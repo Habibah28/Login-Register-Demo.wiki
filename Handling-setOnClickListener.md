@@ -13,9 +13,9 @@ In Android Studio, **this** will have red jagged line. When you click it, a red 
 1. Cast parameter to android.view.View.OnClickListener
 2. Make 'YourActivity' implement 'android.view.View.OnClickListener'
 
-The first option will change your code to `your_button.setOnClickListener((View.OnClickListener) this);`
+The **first option** will change your code to `your_button.setOnClickListener((View.OnClickListener) this);`
 
-The second option will add `implements View.OnClickListener`, and add onClick method:-
+The **second option** will add `implements View.OnClickListener`, and add onClick method:-
 
     @Override  
         public void onClick(View v) {  
@@ -34,6 +34,26 @@ To go to other activity by clicking the button (YourActivity **to** NewActivity)
 OR
 
     startActivity(new Intent(this, NewActivity.class));
+
+## How it will look?
+
+After you followed the instructions above, you code should be like this:
+
+    @Override
+        protected void onCreate(Bundle savedInstanceState) {
+            super.onCreate(savedInstanceState);
+            setContentView(R.layout.your_activity_layout);
+    
+            Button your_button = (Button) findViewById(R.id.your_button_id_in_layout);
+            your_button.setOnClickListener(this);
+        }
+    
+    @Override
+        public void onClick(View v) {
+            // add your code here
+            Intent intent = new Intent(this, NewActivity.class);
+            startActivity(intent);
+       }
 
 That's all!
 
