@@ -17,10 +17,10 @@ The first option will change your code to `your_button.setOnClickListener((View.
 
 The second option will add `implements View.OnClickListener`, and add onClick method:-
 
-`@Override  
-    public void onClick(View v) {  
-        // add your code here  
-    }`
+    `@Override  
+        public void onClick(View v) {  
+            // add your code here  
+        }`
 
 I will focus more on the **second option** because I personally think it's way better in managing more than one button. Either one is fine but I will tell you later about it.
 
@@ -28,12 +28,12 @@ I will focus more on the **second option** because I personally think it's way b
 
 To go to other activity by clicking the button (YourActivity **to** NewActivity), all you need to do is add this code **in onClick method**, (noticed the comment of **`// add your code here`** ? That's where you should put the Intent):
 
-`Intent intent = new Intent(this, NewActivity.class);`
-`startActivity(intent);`
+    `Intent intent = new Intent(this, NewActivity.class);`
+    `startActivity(intent);`
 
 OR
 
-`startActivity(new Intent(this, NewActivity.class));`
+    `startActivity(new Intent(this, NewActivity.class));`
 
 
 ***
