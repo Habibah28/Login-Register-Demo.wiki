@@ -19,7 +19,7 @@ The second option will add `implements View.OnClickListener`, and add onClick me
 
     @Override  
         public void onClick(View v) {  
-            **// add your code here**  
+            // add your code here  
         }
 
 I will focus more on the **second option** because I personally think it's way better in managing more than one button. Either one is fine but I will tell you later about it.
@@ -35,6 +35,7 @@ OR
 
     startActivity(new Intent(this, NewActivity.class));
 
+That's all!
 
 ***
 
@@ -43,7 +44,7 @@ One more way:
     your_button.setOnClickListener(new View.OnClickListener() {  
                 @Override  
                 public void onClick(View v) {  
-                    **// add your code here**  
+                    // add your code here  
                 }  
             });`
 
