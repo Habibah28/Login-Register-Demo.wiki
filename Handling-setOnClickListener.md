@@ -8,7 +8,7 @@ You should 'tell' the activity the button, when clicked, what will happen. In th
 
 `your_button.setOnClickListener(this);`
 
-In Android Studio, **this** will have red jagged line. When you click it, a red bulb will appear at the leftmost of the code. Click the bulb, and you will see 2 options:
+In Android Studio, **this** will have red jagged line. When you click it, a red bulb will appear at the leftmost of the code. Click the bulb, and you will see **2 options**:
 
 1. Cast parameter to android.view.View.OnClickListener
 2. Make 'YourActivity' implement 'android.view.View.OnClickListener'
@@ -22,9 +22,11 @@ The second option will add `implements View.OnClickListener`, and add onClick me
         // add your code here  
     }`
 
-I will focus more on the second option because I personally think it's way better in managing more than one button. Either one is fine but I will tell you later about it.
+I will focus more on the **second option** because I personally think it's way better in managing more than one button. Either one is fine but I will tell you later about it.
 
-To go to other activity by clicking the button (YourActivity to NewActivity), all you need to do is add this code **in onClick method**:
+## How to use
+
+To go to other activity by clicking the button (YourActivity **to** NewActivity), all you need to do is add this code **in onClick method**, (noticed the comment of `// add your code here` ? That's where you should put the Intent):
 
 `Intent intent = new Intent(this, NewActivity.class);`
 `startActivity(intent);`
