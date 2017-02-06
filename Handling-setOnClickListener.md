@@ -2,11 +2,11 @@ To move from an activity to another can be handled using onClickListener of a bu
 
 For example,
 
-`Button your_button = (Button) findViewById(R.id.your_button_id_in_layout);`
+    Button your_button = (Button) findViewById(R.id.your_button_id_in_layout);
 
 You should 'tell' the activity the button, when clicked, what will happen. In this example, it will start another activity.
 
-`your_button.setOnClickListener(this);`
+    your_button.setOnClickListener(this);
 
 In Android Studio, **this** will have red jagged line. When you click it, a red bulb will appear at the leftmost of the code. Click the bulb, and you will see **2 options**:
 
@@ -17,10 +17,10 @@ The first option will change your code to `your_button.setOnClickListener((View.
 
 The second option will add `implements View.OnClickListener`, and add onClick method:-
 
-    `@Override  
+    @Override  
         public void onClick(View v) {  
-            // add your code here  
-        }`
+            **// add your code here**  
+        }
 
 I will focus more on the **second option** because I personally think it's way better in managing more than one button. Either one is fine but I will tell you later about it.
 
@@ -28,23 +28,23 @@ I will focus more on the **second option** because I personally think it's way b
 
 To go to other activity by clicking the button (YourActivity **to** NewActivity), all you need to do is add this code **in onClick method**, (noticed the comment of **`// add your code here`** ? That's where you should put the Intent):
 
-    `Intent intent = new Intent(this, NewActivity.class);`
-    `startActivity(intent);`
+    Intent intent = new Intent(this, NewActivity.class);
+    startActivity(intent);
 
 OR
 
-    `startActivity(new Intent(this, NewActivity.class));`
+    startActivity(new Intent(this, NewActivity.class));
 
 
 ***
 
 One more way:
 
-`your_button.setOnClickListener(new View.OnClickListener() {  
-            @Override  
-            public void onClick(View v) {  
-                // add your code here  
-            }  
-        });`
+    your_button.setOnClickListener(new View.OnClickListener() {  
+                @Override  
+                public void onClick(View v) {  
+                    **// add your code here**  
+                }  
+            });`
 
 This one already have onClick method with it. Same rule applied to add startActivity like mentioned above - add it **in onClick**. Using this way, you don't need to tell the onClick method _which_ button will do _what_ (in case have more than one button).
