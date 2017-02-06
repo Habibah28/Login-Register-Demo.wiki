@@ -13,16 +13,16 @@ In Android Studio, **this** will have red jagged line. When you click it, a red 
 1. Cast parameter to android.view.View.OnClickListener
 2. Make 'YourActivity' implement 'android.view.View.OnClickListener'
 
-The **first option** will change your code to `your_button.setOnClickListener((View.OnClickListener) this);`
+The **first option** when you **choose** it will change your code to `your_button.setOnClickListener((View.OnClickListener) this);`
 
-The **second option** will add `implements View.OnClickListener`, and add onClick method:-
+Meanwhile the **second option** will add `implements View.OnClickListener`, and add onClick method:-
 
     @Override  
         public void onClick(View v) {  
             // add your code here  
         }
 
-I will focus more on the **second option** because I personally think it's way better in managing more than one button. Either one is fine but I will tell you later about it.
+You can only choose **either one**. I will focus more on the **second option** because I personally think it's way better in managing more than one button. Either one is fine but I will tell you later about it.
 
 ## How to use
 
