@@ -61,6 +61,8 @@ That's all!
 
 One more way:
 
+If you replace `this` in `setOnClickListener(this)` with `new On` (yes you read it right I didn't type in full), Android Studio will give suggestion of few things, including `OnClickListener`. Just choose it and you will get like below:
+
     your_button.setOnClickListener(new View.OnClickListener() {  
                 @Override  
                 public void onClick(View v) {  
@@ -69,3 +71,19 @@ One more way:
             });`
 
 This one already have onClick method with it. Same rule applied to add startActivity like mentioned above - add it **in onClick**. Using this way, you don't need to tell the onClick method _which_ button will do _what_ (in case have more than one button).
+
+So, in the end your code will look like this:
+
+    @Override
+        protected void onCreate(Bundle savedInstanceState) {
+            super.onCreate(savedInstanceState);
+            setContentView(R.layout.your_activity_layout);
+    
+            Button your_button = (Button) findViewById(R.id.your_button_id_in_layout);
+            your_button.setOnClickListener(new View.OnClickListener() {  
+                @Override  
+                public void onClick(View v) {  
+                    // add your code here  
+                }  
+            });`
+        }
