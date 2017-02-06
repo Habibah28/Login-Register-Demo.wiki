@@ -18,9 +18,7 @@ The first option will change your code to `your_button.setOnClickListener((View.
 The second option will add `implements View.OnClickListener`, and add onClick method:-
 
 `@Override`
-    `public void onClick(View v) {`
-
-    `}`
+    `public void onClick(View v) { }`
 
 I will focus more on the second option because I personally think it's way better in managing more than one button. Either one is fine but I will tell you later about it.
 
