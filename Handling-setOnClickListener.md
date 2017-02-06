@@ -59,7 +59,7 @@ That's all!
 
 ***
 
-One more way:
+## One more way!
 
 If you replace `this` in `setOnClickListener(this)` with `new On` (yes you read it right I didn't type in full), Android Studio will give suggestion of few things, including `OnClickListener`. Just choose it and you will get like below:
 
