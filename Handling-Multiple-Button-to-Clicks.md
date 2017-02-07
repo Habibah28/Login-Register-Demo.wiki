@@ -28,4 +28,4 @@ Keep in mind, for the next lines of codes is for `onClick` method! Refer to comm
         }
     }
 
-If you have more buttons, just continue the `case`! Don't forget to declare the buttons in `onCreate`.
+If you have more buttons, just continue the `case`! Don't forget to declare the buttons in `onCreate`. Click [here](https://www.tutorialspoint.com/java/switch_statement_in_java.htm) to learn more of switch case.
