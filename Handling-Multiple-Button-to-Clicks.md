@@ -1,6 +1,6 @@
 Previously, the example is for one button. What about more than one? Clue: Conditional statement.
 
-We must tell the app which button will do what. In this note, I will use switch case. If else is fine but switch case is way more organized. We start by declaring the button widgets:
+We must tell the app which button will do what. In this note, I will use switch case. If else is fine but switch case is way more organized. We start by declaring the button widgets in `onCreate`:
 
     Button button_one = (Button) findViewById(R.id.button_one_id_in_layout);
     Button button_two = (Button) findViewById(R.id.button_two_id_in_layout);
@@ -10,7 +10,7 @@ Both need their own setOnClickListener:
     button_one.setOnClickListener(this);
     button_two.setOnClickListener(this);
 
-Keep in mind, for the next lines of codes is for onClick method! Refer to comments of each line for explanation
+Keep in mind, for the next lines of codes is for `onClick` method! Refer to comments of each line for explanation
 
     @Override  
     public void onClick(View v) {  
@@ -27,3 +27,5 @@ Keep in mind, for the next lines of codes is for onClick method! Refer to commen
                 break;
         }
     }
+
+If you have more buttons, just continue the `case`! Don't forget to declare the buttons in `onCreate`.
