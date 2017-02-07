@@ -1,4 +1,4 @@
-Previously, the example is for one button. What about more than one? Clue: Conditional statement.
+[Previously](https://github.com/Habibah28/Login-Register-Demo/wiki/Handling-setOnClickListener), the example is for one button. What about more than one? Clue: Conditional statement.
 
 We must tell the app which button will do what. In this note, I will use switch case. If else is fine but switch case is way more organized. We start by declaring the button widgets in `onCreate`:
 
